@@ -1,0 +1,14 @@
+{
+    "homebridge": {
+        "webhook_url": "http://localhost:51828",
+        "notify_interval": 60
+    },
+    "devices": [
+        {
+            "device_id": "camg.co2.sensor",
+            "mac_address": "00:11:22:33:44:55",
+            "bt_sensor_characteristic": "D44BC439-ABFD-45A2-B575-925416129601",
+            "bt_battery_level_characteristic": "00002A19-0000-1000-8000-00805F9B34FB"
+        }
+    ]
+}
